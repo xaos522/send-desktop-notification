@@ -1,9 +1,0 @@
-[Unit]
-Description=Send Desktop Notification
-
-[Service]
-Type=simple
-ExecStart=/usr/local/bin/send-desktop-notification.sh -i timeshift "Message summary" "Full Message"
-
-[Install]
-WantedBy=multi-user.target
